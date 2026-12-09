@@ -9,14 +9,20 @@ Reusable content elements for Joomla 6+.
 
 ## Package
 
-Version `1.2.9` contains:
+Version `1.2.10` contains:
 
 - `com_devartelements` — administrator component (source of truth for element records)
 - `mod_devartelements` — frontend module renderer for one published element
 
 Element families: Content Blocks, Navigation, Data, Media, and Pricing.
 
-### Highlights in 1.2.9
+### Highlights in 1.2.10
+
+- Navbar: optional mobile toggle border, optional Menu label (icon-only), hamburger icon size / colour
+- Branding: font-size settings for Brand name and Tagline (presets + custom rem)
+- Copyright: font-size setting for copyright text (presets + custom rem)
+
+### Also in 1.2.9
 
 - Quality / security hardening: chart theme escape, admin FA SRI, safer admin select fields
 - Article content plugins receive article `attribs`; video MIME by extension; shared `UrlHelper`
@@ -106,7 +112,7 @@ Element families: Content Blocks, Navigation, Data, Media, and Pricing.
 
 ## Install / Update
 
-1. Install or update `pkg_devartelements_v1.2.9.zip` from [Releases](https://github.com/devartgr/joomla-devart-elements/releases).
+1. Install or update `pkg_devartelements_v1.2.10.zip` from [Releases](https://github.com/devartgr/joomla-devart-elements/releases).
 2. Or use Joomla’s extension update server (configured in the package manifest).
 
 ## Documentation

@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.10 (2026-12-09)
+
+### Added
+- Navbar: mobile toggle options to hide the button border, hide the Menu label (icon-only), and set hamburger icon size / colour.
+- Branding: font-size settings for Brand name and Tagline (presets + custom rem).
+- Copyright: font-size setting for copyright text (presets + custom rem).
+
+### Requirements
+- Joomla 6.0+
+- PHP 8.3.0+
+
 ## 1.2.9 (2026-10-31)
 
 ### Security

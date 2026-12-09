@@ -3,6 +3,23 @@
     <changelog>
         <element>pkg_devartelements</element>
         <type>package</type>
+        <version>1.2.10</version>
+        <addition>
+            <item>Navbar: optional mobile toggle border, optional label, and hamburger icon size/colour controls</item>
+            <item>Branding: font-size presets (and custom rem) for brand name and tagline</item>
+            <item>Copyright: font-size presets (and custom rem) for copyright text</item>
+        </addition>
+        <note>
+            <item>Recommended update for all DevArt Elements installations</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Always test updates on a staging environment before production deployment</item>
+        </note>
+    </changelog>
+
+
+    <changelog>
+        <element>pkg_devartelements</element>
+        <type>package</type>
         <version>1.2.9</version>
         <security>
             <item>Chart theme/type class attributes are whitelisted and escaped on the frontend</item>
